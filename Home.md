@@ -4,6 +4,16 @@
 
 要参与贡献可直接在issue发布，或者联系我thyrixyang@gmail.com添加管理权限
 
+要直接编辑Wiki需要两步：
+
+1.先告诉我账号
+
+2.我邀请你以后，点击这个链接
+
+invite link： https://github.com/ThyrixYang/nju_cs_kaoyan_19/invitations
+
+
+
 qq群：73756772
 
 一条贡献应该有
