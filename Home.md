@@ -8,7 +8,7 @@
 
 1.先告诉我账号
 
-2.我邀请你以后，点击这个链接
+2.我邀请你以后，(在登陆了你的github账号的情况下)点击这个链接
 
 invite link： https://github.com/ThyrixYang/nju_cs_kaoyan_19/invitations
 
