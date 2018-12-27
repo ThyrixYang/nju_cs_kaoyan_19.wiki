@@ -1,7 +1,5 @@
 这是南京大学2019考研题目回忆专用Wiki。
 
-### [2018 wiki　传送门](https://github.com/ThyrixYang/nju_cs_kaoyan/wiki)
-
 持续更新中．．．欢迎参与管理，发布和完善题目以及解答，发布各类心得体会等
 
 要参与贡献可直接在issue发布，或者联系我thyrixyang@gmail.com添加管理权限
@@ -17,3 +15,5 @@ qq群：73756772
 3.证明Catalan数的公式。（by 咸鱼）
 
 欢迎贡献关于考研南大CS的各类经验帖（包括英语数学政治等）
+
+### [2018 wiki传送门](https://github.com/ThyrixYang/nju_cs_kaoyan/wiki)
