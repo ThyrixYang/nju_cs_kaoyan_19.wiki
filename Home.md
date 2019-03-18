@@ -1,3 +1,5 @@
+### [2018 wiki传送门](https://github.com/ThyrixYang/nju_cs_kaoyan/w
+
 这是南京大学2019考研题目回忆专用Wiki。
 
 持续更新中．．．欢迎参与管理，发布和完善题目以及解答，发布各类心得体会等
