@@ -4,7 +4,9 @@
 
 持续更新中．．．欢迎参与管理，发布和完善题目以及解答，发布各类心得体会等
 
-要参与贡献可直接在issue发布，或者联系我thyrixyang@gmail.com添加管理权限
+要参与贡献可直接在issue发布，或在qq群咨询管理员，或者联系我thyrixyang@gmail.com添加管理权限（或直接发邮件附上内容）
+
+qq群：73756772
 
 要直接编辑Wiki需要两步：
 
@@ -14,9 +16,6 @@
 
 invite link： https://github.com/ThyrixYang/nju_cs_kaoyan_19/invitations
 
-
-
-qq群：73756772
 
 一条贡献应该有
 题号（忘了题号不写也行，注意和别的题分开） 题面 贡献者署名(不写也行）
