@@ -32,6 +32,5 @@
 
 ### [经验贴by k](https://github.com/ThyrixYang/nju_cs_kaoyan_19/wiki/%E7%BB%8F%E9%AA%8C%E8%B4%B4by-k)
 
-### [FAQ](https://github.com/ThyrixYang/nju_cs_kaoyan_19/wiki/FAQ)
 
 
