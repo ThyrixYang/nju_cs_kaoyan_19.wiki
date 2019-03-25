@@ -24,10 +24,10 @@
 
 ## 2019 AI回忆及解答
 
-### [FAQ](https://github.com/ThyrixYang/nju_cs_kaoyan_19/wiki/FAQ)
-
 ## CS经验贴
 
 ## AI经验贴
+
+### [FAQ](https://github.com/ThyrixYang/nju_cs_kaoyan_19/wiki/FAQ)
 
 
