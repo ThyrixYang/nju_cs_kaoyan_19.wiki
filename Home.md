@@ -28,6 +28,8 @@
 
 ## CS经验贴
 
+### [菜鸡的非全心得（by阿金)](https://github.com/ThyrixYang/nju_cs_kaoyan_19/blob/master/%E8%8F%9C%E9%B8%A1%E7%9A%84%E9%9D%9E%E5%85%A8%E5%BF%83%E5%BE%97%EF%BC%88by%E9%98%BF%E9%87%91%EF%BC%89)
+
 ## AI经验贴
 
 ### [经验贴by k](https://github.com/ThyrixYang/nju_cs_kaoyan_19/wiki/%E7%BB%8F%E9%AA%8C%E8%B4%B4by-k)
