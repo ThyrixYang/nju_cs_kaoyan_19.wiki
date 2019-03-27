@@ -26,8 +26,9 @@
 
 ### [2019南大AI考研笔试回忆](https://github.com/ThyrixYang/nju_cs_kaoyan_19/wiki/2019%E5%8D%97%E5%A4%A7AI%E8%80%83%E7%A0%94%E7%AC%94%E8%AF%95%E5%9B%9E%E5%BF%86)
 
-### [2019南大AI qa]
+### [2019南大AI Q&A]
 (https://github.com/ThyrixYang/nju_cs_kaoyan_19/wiki/%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%AD%A6%E9%99%A220%E8%80%83%E7%A0%94Q&A)
+
 ## CS经验贴
 
 ### [菜鸡的非全心得（by阿金)](https://github.com/ThyrixYang/nju_cs_kaoyan_19/blob/master/%E8%8F%9C%E9%B8%A1%E7%9A%84%E9%9D%9E%E5%85%A8%E5%BF%83%E5%BE%97%EF%BC%88by%E9%98%BF%E9%87%91%EF%BC%89)
