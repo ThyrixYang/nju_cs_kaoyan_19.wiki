@@ -25,8 +25,6 @@
 ## 2019 AI回忆及解答
 
 ### [2019南大AI考研笔试回忆](https://github.com/ThyrixYang/nju_cs_kaoyan_19/wiki/2019%E5%8D%97%E5%A4%A7AI%E8%80%83%E7%A0%94%E7%AC%94%E8%AF%95%E5%9B%9E%E5%BF%86)
-### [2019南大AI Q&A]
-(https://github.com/ThyrixYang/nju_cs_kaoyan_19/wiki/ai%E8%80%83%E7%A0%94Q&A%E3%80%90%E8%80%83ai%E5%89%8D%E5%BF%85%E7%9C%8B%E3%80%91)
 
 ## CS经验贴
 
