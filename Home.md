@@ -32,6 +32,8 @@
 
 ### [所用教材总结 by 叮当](https://github.com/ThyrixYang/nju_cs_kaoyan_19/blob/master/%E6%89%80%E7%94%A8%E6%95%99%E6%9D%90%E6%80%BB%E7%BB%93\(by%20%E5%8F%AE%E5%BD%93.pdf)
 
+### [三跨南大CS专硕上岸的一点经验 by big头](https://github.com/ThyrixYang/nju_cs_kaoyan_19/wiki/%E4%B8%89%E8%B7%A8%E5%8D%97%E5%A4%A7CS%E4%B8%93%E7%A1%95%E4%B8%8A%E5%B2%B8%E7%9A%84%E4%B8%80%E7%82%B9%E7%BB%8F%E9%AA%8C%EF%BC%88by-big%E5%A4%B4%EF%BC%89)
+
 ## AI经验贴
 
 ### [经验贴by k](https://github.com/ThyrixYang/nju_cs_kaoyan_19/wiki/%E7%BB%8F%E9%AA%8C%E8%B4%B4by-k)
