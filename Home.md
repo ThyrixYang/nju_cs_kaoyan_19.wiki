@@ -38,6 +38,8 @@
 
 ### [njucs经验贴by努力的面包酱](https://github.com/ThyrixYang/nju_cs_kaoyan_19/wiki/njucs%E7%BB%8F%E9%AA%8C%E8%B4%B4by%E5%8A%AA%E5%8A%9B%E7%9A%84%E9%9D%A2%E5%8C%85%E9%85%B1)
 
+### [经验贴by佚名](https://github.com/ThyrixYang/nju_cs_kaoyan_19/blob/master/%E7%BB%8F%E9%AA%8C%E8%B4%B4by%E4%BD%9A%E5%90%8D.pdf)
+
 ## AI经验贴
 
 ### [19ai经验贴by K.](https://github.com/ThyrixYang/nju_cs_kaoyan_19/wiki/19ai%E7%BB%8F%E9%AA%8C%E8%B4%B4by-K.)
