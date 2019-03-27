@@ -34,6 +34,8 @@
 
 ### [三跨南大CS专硕上岸的一点经验 by big头](https://github.com/ThyrixYang/nju_cs_kaoyan_19/wiki/%E4%B8%89%E8%B7%A8%E5%8D%97%E5%A4%A7CS%E4%B8%93%E7%A1%95%E4%B8%8A%E5%B2%B8%E7%9A%84%E4%B8%80%E7%82%B9%E7%BB%8F%E9%AA%8C%EF%BC%88by-big%E5%A4%B4%EF%BC%89)
 
+### [njucs经验贴by努力的面包酱](https://github.com/ThyrixYang/nju_cs_kaoyan_19/wiki/njucs%E7%BB%8F%E9%AA%8C%E8%B4%B4by%E5%8A%AA%E5%8A%9B%E7%9A%84%E9%9D%A2%E5%8C%85%E9%85%B1)
+
 ## AI经验贴
 
 ### [经验贴by k](https://github.com/ThyrixYang/nju_cs_kaoyan_19/wiki/%E7%BB%8F%E9%AA%8C%E8%B4%B4by-k)
