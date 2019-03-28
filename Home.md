@@ -42,6 +42,8 @@
 
 ### [经验贴 by 卓别琳](https://github.com/ThyrixYang/nju_cs_kaoyan_19/blob/master/%E7%BB%8F%E9%AA%8C%E8%B4%B4%20zbl.pdf)
 
+### [2019在职跨考南大计算机非全日制专硕-初试364经验帖](https://www.cnblogs.com/yangyuliufeng/p/10613544.html)
+
 ## AI经验贴
 
 ### [19ai经验贴by K.](https://github.com/ThyrixYang/nju_cs_kaoyan_19/wiki/19ai%E7%BB%8F%E9%AA%8C%E8%B4%B4by-K.)
