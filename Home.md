@@ -40,6 +40,8 @@
 
 ### [经验贴by佚名](https://github.com/ThyrixYang/nju_cs_kaoyan_19/blob/master/%E7%BB%8F%E9%AA%8C%E8%B4%B41by%E4%BD%9A%E5%90%8D.pdf)
 
+### [经验贴 by 卓别琳](https://github.com/ThyrixYang/nju_cs_kaoyan_19/blob/master/%E7%BB%8F%E9%AA%8C%E8%B4%B4%20zbl.pdf)
+
 ## AI经验贴
 
 ### [19ai经验贴by K.](https://github.com/ThyrixYang/nju_cs_kaoyan_19/wiki/19ai%E7%BB%8F%E9%AA%8C%E8%B4%B4by-K.)
