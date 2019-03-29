@@ -6,6 +6,8 @@
 
 [如何参与贡献及管理](https://github.com/ThyrixYang/nju_cs_kaoyan_19/wiki/%E5%A6%82%E4%BD%95%E5%8F%82%E4%B8%8E%E8%B4%A1%E7%8C%AE%E5%8F%8A%E7%AE%A1%E7%90%86)
 
+[到issue提问](https://github.com/ThyrixYang/nju_cs_kaoyan_19/issues)
+
 ## 2019 CS回忆及解答
 
 ### [2019南大CS考研初试专业课题目](https://github.com/ThyrixYang/nju_cs_kaoyan_19/wiki/2019%E5%8D%97%E5%A4%A7CS%E8%80%83%E7%A0%94%E5%88%9D%E8%AF%95%E4%B8%93%E4%B8%9A%E8%AF%BE%E9%A2%98%E7%9B%AE)
