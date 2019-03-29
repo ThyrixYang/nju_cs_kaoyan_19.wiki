@@ -52,6 +52,8 @@
 
 ### [sergi的教训经验](https://github.com/ThyrixYang/nju_cs_kaoyan_19/blob/master/sergi%E7%9A%84%E6%95%99%E8%AE%AD%E7%BB%8F%E9%AA%8C.pdf)
 
+### [CS考研经验贴 By TheXJX](https://github.com/JiaxinTse/NJU-CS-Kaoyan)
+
 ## AI经验贴
 
 ### [19ai经验贴by K.](https://github.com/ThyrixYang/nju_cs_kaoyan_19/wiki/19ai%E7%BB%8F%E9%AA%8C%E8%B4%B4by-K.)
