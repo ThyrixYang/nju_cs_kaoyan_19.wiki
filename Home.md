@@ -48,6 +48,8 @@
 
 ### [双非辞职考研教训贴-by启明星](https://github.com/ThyrixYang/nju_cs_kaoyan_19/blob/master/%E5%8F%8C%E9%9D%9E%E8%BE%9E%E8%81%8C%E8%80%83%E7%A0%94%E6%95%99%E8%AE%AD%E8%B4%B4-by%E5%90%AF%E6%98%8E%E6%98%9F.pdf)
 
+### [sergi的教训经验](https://github.com/ThyrixYang/nju_cs_kaoyan_19/blob/master/sergi%E7%9A%84%E6%95%99%E8%AE%AD%E7%BB%8F%E9%AA%8C.pdf)
+
 ## AI经验贴
 
 ### [19ai经验贴by K.](https://github.com/ThyrixYang/nju_cs_kaoyan_19/wiki/19ai%E7%BB%8F%E9%AA%8C%E8%B4%B4by-K.)
