@@ -44,6 +44,10 @@
 
 ### [2019在职跨考南大计算机非全日制专硕-初试364经验帖](https://www.cnblogs.com/yangyuliufeng/p/10613544.html)
 
+### [跨考 CS 专硕经验贴 by 渣渣](https://github.com/ThyrixYang/nju_cs_kaoyan_19/blob/master/%E8%B7%A8%E8%80%83%20CS%20%E4%B8%93%E7%A1%95%E7%BB%8F%E9%AA%8C%E8%B4%B4%20by%20%E6%B8%A3%E6%B8%A3.pdf)
+
+### [双非辞职考研教训贴-by启明星](https://github.com/ThyrixYang/nju_cs_kaoyan_19/blob/master/%E5%8F%8C%E9%9D%9E%E8%BE%9E%E8%81%8C%E8%80%83%E7%A0%94%E6%95%99%E8%AE%AD%E8%B4%B4-by%E5%90%AF%E6%98%8E%E6%98%9F.pdf)
+
 ## AI经验贴
 
 ### [19ai经验贴by K.](https://github.com/ThyrixYang/nju_cs_kaoyan_19/wiki/19ai%E7%BB%8F%E9%AA%8C%E8%B4%B4by-K.)
