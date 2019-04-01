@@ -8,7 +8,7 @@
 
 [到issue提问](https://github.com/ThyrixYang/nju_cs_kaoyan_19/issues)
 
-2017-2019录取名单在[code](https://github.com/ThyrixYang/nju_cs_kaoyan_19)
+2017-2019录取名单分数排名在[code](https://github.com/ThyrixYang/nju_cs_kaoyan_19)
 
 ## 2019 CS回忆及解答
 
