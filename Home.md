@@ -56,6 +56,8 @@
 
 ### [CS考研经验贴 By TheXJX](https://github.com/JiaxinTse/NJU-CS-Kaoyan)
 
+### [CS专硕经验贴 by仰望星空](https://github.com/ThyrixYang/nju_cs_kaoyan_19/wiki/CS%E4%B8%93%E7%A1%95%E7%BB%8F%E9%AA%8C%E5%B8%96-by%E4%BB%B0%E6%9C%9B%E6%98%9F%E7%A9%BA)
+
 ## AI经验贴
 
 ### [19ai经验贴by K.](https://github.com/ThyrixYang/nju_cs_kaoyan_19/wiki/19ai%E7%BB%8F%E9%AA%8C%E8%B4%B4by-K.)
