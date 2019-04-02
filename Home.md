@@ -42,7 +42,7 @@
 
 ### [njucs经验贴by努力的面包酱](https://github.com/ThyrixYang/nju_cs_kaoyan_19/wiki/njucs%E7%BB%8F%E9%AA%8C%E8%B4%B4by%E5%8A%AA%E5%8A%9B%E7%9A%84%E9%9D%A2%E5%8C%85%E9%85%B1)
 
-### [经验贴by佚名](https://github.com/ThyrixYang/nju_cs_kaoyan_19/blob/master/%E7%BB%8F%E9%AA%8C%E8%B4%B41by%E4%BD%9A%E5%90%8D.pdf)
+### [经验贴by佚名(391)](https://github.com/ThyrixYang/nju_cs_kaoyan_19/blob/master/%E7%BB%8F%E9%AA%8C%E8%B4%B41by%E4%BD%9A%E5%90%8D.pdf)
 
 ### [经验贴 by 卓别琳](https://github.com/ThyrixYang/nju_cs_kaoyan_19/blob/master/%E7%BB%8F%E9%AA%8C%E8%B4%B4%20zbl.pdf)
 
@@ -57,6 +57,8 @@
 ### [CS考研经验贴 By TheXJX](https://github.com/JiaxinTse/NJU-CS-Kaoyan)
 
 ### [CS专硕经验贴 by仰望星空](https://github.com/ThyrixYang/nju_cs_kaoyan_19/wiki/CS%E4%B8%93%E7%A1%95%E7%BB%8F%E9%AA%8C%E5%B8%96-by%E4%BB%B0%E6%9C%9B%E6%98%9F%E7%A9%BA)
+
+### [经验贴by佚名(396)](https://github.com/ThyrixYang/nju_cs_kaoyan_19/wiki/%E7%BB%8F%E9%AA%8C%E8%B4%B4by%E4%BD%9A%E5%90%8D(396))
 
 ## AI经验贴
 
