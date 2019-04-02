@@ -64,6 +64,8 @@
 
 ### [经验帖by补补弟](https://github.com/ThyrixYang/nju_cs_kaoyan_19/blob/master/CS%E4%B8%93%E7%A1%95%E7%A7%91%E7%8F%AD%E5%B0%8F%E7%99%BD%E7%BB%8F%E9%AA%8C%E5%B8%96%EF%BC%88%E9%80%82%E5%90%88%E5%9F%BA%E7%A1%80%E8%96%84%E5%BC%B1%EF%BC%89.md)
 
+### [经验帖by补补哥](https://github.com/ThyrixYang/nju_cs_kaoyan_19/blob/master/%E7%BB%8F%E9%AA%8C%E5%B8%96by%E8%A1%A5%E8%A1%A5%E5%93%A5.pdf)
+
 ## AI经验贴
 
 ### [19ai经验贴by K.](https://github.com/ThyrixYang/nju_cs_kaoyan_19/wiki/19ai%E7%BB%8F%E9%AA%8C%E8%B4%B4by-K.)
