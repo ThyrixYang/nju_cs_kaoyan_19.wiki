@@ -4,6 +4,8 @@
 
 持续更新中．．．欢迎参与管理，发布和完善题目以及解答，发布各类心得体会等．
 
+**作者保留一切著作权，若无明确说明则转载必须注明作者和出处，若作者注明禁止转载则须作者同意，若作者注明可随意转载则无要求**
+
 [如何参与贡献及管理](https://github.com/ThyrixYang/nju_cs_kaoyan_19/wiki/%E5%A6%82%E4%BD%95%E5%8F%82%E4%B8%8E%E8%B4%A1%E7%8C%AE%E5%8F%8A%E7%AE%A1%E7%90%86)
 
 [到issue提问](https://github.com/ThyrixYang/nju_cs_kaoyan_19/issues)
