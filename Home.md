@@ -60,7 +60,9 @@
 
 ### [CS专硕经验贴 by仰望星空](https://github.com/ThyrixYang/nju_cs_kaoyan_19/wiki/CS%E4%B8%93%E7%A1%95%E7%BB%8F%E9%AA%8C%E5%B8%96-by%E4%BB%B0%E6%9C%9B%E6%98%9F%E7%A9%BA)
 
-### [经验贴by佚名(396)](https://github.com/ThyrixYang/nju_cs_kaoyan_19/wiki/%E7%BB%8F%E9%AA%8C%E8%B4%B4by%E4%BD%9A%E5%90%8D(396))
+### [经验贴by佚名(396)](https://github.com/ThyrixYang/nju_cs_kaoyan_19/wiki/%E7%BB%8F%E9%AA%8C%E8%B4%B4by%E4%BD%9A%E5%90%8D(396))  
+
+### [经验帖by补补弟](https://github.com/ThyrixYang/nju_cs_kaoyan_19/blob/master/CS%E4%B8%93%E7%A1%95%E7%A7%91%E7%8F%AD%E5%B0%8F%E7%99%BD%E7%BB%8F%E9%AA%8C%E5%B8%96%EF%BC%88%E9%80%82%E5%90%88%E5%9F%BA%E7%A1%80%E8%96%84%E5%BC%B1%EF%BC%89.md)
 
 ## AI经验贴
 
