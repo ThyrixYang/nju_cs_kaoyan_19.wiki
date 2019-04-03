@@ -72,5 +72,5 @@
 
 ### [19ai经验贴by K.](https://github.com/ThyrixYang/nju_cs_kaoyan_19/wiki/19ai%E7%BB%8F%E9%AA%8C%E8%B4%B4by-K.)
 
-![kkk](https://github.com/ThyrixYang/nju_cs_kaoyan_19/blob/master/pic1.jpg "欢迎报考")
+![kkk](https://github.com/ThyrixYang/nju_cs_kaoyan_19/blob/master/pic2.jpg "欢迎报考")
 
