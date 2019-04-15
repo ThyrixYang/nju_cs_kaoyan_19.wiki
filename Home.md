@@ -68,6 +68,8 @@
 
 ### [经验贴by Eric](https://github.com/ThyrixYang/nju_cs_kaoyan_19/wiki/%E7%BB%8F%E9%AA%8C%E8%B4%B4by-Eric)
 
+### [考研经验帖 by tree](https://github.com/ThyrixYang/nju_cs_kaoyan_19/blob/master/%E8%80%83%E7%A0%94%E7%BB%8F%E9%AA%8C%E5%B8%96%20by%20tree.pdf)
+
 ## AI经验贴
 
 ### [19ai经验贴by K.](https://github.com/ThyrixYang/nju_cs_kaoyan_19/wiki/19ai%E7%BB%8F%E9%AA%8C%E8%B4%B4by-K.)
