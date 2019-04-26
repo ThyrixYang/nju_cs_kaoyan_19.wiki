@@ -72,6 +72,8 @@
 
 ### [19菜机的经验贴](https://github.com/ThyrixYang/nju_cs_kaoyan_19/blob/master/19%E8%8F%9C%E6%9C%BA%E7%9A%84%E7%BB%8F%E9%AA%8C%E8%B4%B4.pdf)
 
+### [2019上岸南大cs经验教训帖by行云流水](https://github.com/ThyrixYang/nju_cs_kaoyan_19/blob/master/2019%E4%B8%8A%E5%B2%B8%E5%8D%97%E5%A4%A7cs%E7%BB%8F%E9%AA%8C%E6%95%99%E8%AE%AD%E5%B8%96by%E8%A1%8C%E4%BA%91%E6%B5%81%E6%B0%B4.pdf)
+
 ## AI经验贴
 
 ### [19ai经验贴by K.](https://github.com/ThyrixYang/nju_cs_kaoyan_19/wiki/19ai%E7%BB%8F%E9%AA%8C%E8%B4%B4by-K.)
