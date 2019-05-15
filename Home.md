@@ -1,4 +1,4 @@
-### [2018 wiki传送门](https://github.com/ThyrixYang/nju_cs_kaoyan/wiki)
+## [主页（历年wiki链接）](https://github.com/nju-kaoyan/nju_csai_kaoyan)
 
 这是南京大学2019  CS&AI考研题目回忆及经验贴专用Wiki。
 
