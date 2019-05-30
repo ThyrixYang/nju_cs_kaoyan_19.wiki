@@ -32,7 +32,7 @@
 
 ### [2019南大AI考研笔试回忆](https://github.com/ThyrixYang/nju_cs_kaoyan_19/wiki/2019%E5%8D%97%E5%A4%A7AI%E8%80%83%E7%A0%94%E7%AC%94%E8%AF%95%E5%9B%9E%E5%BF%86)
 
-### [南大AI Q&A(Update 20190410)](https://github.com/ThyrixYang/nju_cs_kaoyan_19/wiki/%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%AD%A6%E9%99%A220%E8%80%83%E7%A0%94%E7%AD%94%E7%96%91)
+### [南大AI Q&A(Update 20190530)](https://github.com/ThyrixYang/nju_cs_kaoyan_19/wiki/%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%AD%A6%E9%99%A220%E8%80%83%E7%A0%94%E7%AD%94%E7%96%91)
 
 ## CS经验贴
 
