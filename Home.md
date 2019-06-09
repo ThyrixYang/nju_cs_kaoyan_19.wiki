@@ -26,8 +26,6 @@
 
 ### [2019南大CS考研面试回忆](https://github.com/ThyrixYang/nju_cs_kaoyan_19/wiki/2019%E5%8D%97%E5%A4%A7CS%E8%80%83%E7%A0%94%E9%9D%A2%E8%AF%95%E5%9B%9E%E5%BF%86)
 
-### [2019南大CS考研心理测验回忆及解答](https://github.com/ThyrixYang/nju_cs_kaoyan_19/wiki/2019%E5%8D%97%E5%A4%A7CS%E8%80%83%E7%A0%94%E5%BF%83%E7%90%86%E6%B5%8B%E9%AA%8C%E5%9B%9E%E5%BF%86%E5%8F%8A%E8%A7%A3%E7%AD%94)
-
 ## 2019 AI回忆及解答
 
 ### [2019南大AI考研笔试回忆](https://github.com/ThyrixYang/nju_cs_kaoyan_19/wiki/2019%E5%8D%97%E5%A4%A7AI%E8%80%83%E7%A0%94%E7%AC%94%E8%AF%95%E5%9B%9E%E5%BF%86)
