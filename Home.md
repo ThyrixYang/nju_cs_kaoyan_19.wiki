@@ -32,6 +32,12 @@
 
 ### [南大AI Q&A(Update 20190903)](https://github.com/ThyrixYang/nju_cs_kaoyan_19/wiki/%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E5%AD%A6%E9%99%A220%E8%80%83%E7%A0%94%E7%AD%94%E7%96%91)
 
+## AI经验贴
+
+### [19ai经验贴by K.](https://github.com/ThyrixYang/nju_cs_kaoyan_19/wiki/19ai%E7%BB%8F%E9%AA%8C%E8%B4%B4by-K.)
+
+### [aima自学经验 by 晓得艾](https://github.com/ThyrixYang/nju_cs_kaoyan_19/wiki/aima自学经验-by-晓得艾)
+
 ## CS经验贴
 
 ### [菜鸡的非全心得（by阿金)](https://github.com/ThyrixYang/nju_cs_kaoyan_19/blob/master/%E8%8F%9C%E9%B8%A1%E7%9A%84%E9%9D%9E%E5%85%A8%E5%BF%83%E5%BE%97%EF%BC%88by%E9%98%BF%E9%87%91%EF%BC%89)
@@ -72,10 +78,5 @@
 
 ### [2019上岸南大cs经验教训帖by行云流水](https://github.com/ThyrixYang/nju_cs_kaoyan_19/blob/master/2019%E4%B8%8A%E5%B2%B8%E5%8D%97%E5%A4%A7cs%E7%BB%8F%E9%AA%8C%E6%95%99%E8%AE%AD%E5%B8%96by%E8%A1%8C%E4%BA%91%E6%B5%81%E6%B0%B4.pdf)
 
-## AI经验贴
-
-### [19ai经验贴by K.](https://github.com/ThyrixYang/nju_cs_kaoyan_19/wiki/19ai%E7%BB%8F%E9%AA%8C%E8%B4%B4by-K.)
-
-### [aima自学经验 by 晓得艾](https://github.com/ThyrixYang/nju_cs_kaoyan_19/wiki/aima自学经验-by-晓得艾)
 ![kkk](https://github.com/ThyrixYang/nju_cs_kaoyan_19/blob/master/pic2.jpg "欢迎报考")
 
