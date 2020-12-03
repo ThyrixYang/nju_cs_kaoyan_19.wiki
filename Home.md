@@ -78,5 +78,9 @@
 
 ### [2019上岸南大cs经验教训帖by行云流水](https://github.com/ThyrixYang/nju_cs_kaoyan_19/blob/master/2019%E4%B8%8A%E5%B2%B8%E5%8D%97%E5%A4%A7cs%E7%BB%8F%E9%AA%8C%E6%95%99%E8%AE%AD%E5%B8%96by%E8%A1%8C%E4%BA%91%E6%B5%81%E6%B0%B4.pdf)
 
+## 考研人在学术界
+
+自从我考研(2018)到现在(2020)已经两年有余，我也已经从一个考研做题家逐渐向学术方向转变，再看看[自己两年前的经验贴](https://github.com/ThyrixYang/nju_cs_kaoyan/wiki/%E7%BB%8F%E9%AA%8C%E8%B4%B4by%E5%92%B8%E9%B1%BC)感概良多。这几年几乎每一个考研南大cs的同学都看过这些往年学长学姐写下的经验，开源合作的模式能够有这样巨大的影响力是我一开始没有想到的。作为一个初出茅庐的学术菜鸟我才刚发了一篇a类文章，但是我想把这个精神继续下去，于是有个[这个AI学术的仓库](https://github.com/ThyrixYang/awesome-artificial-intelligence-research)。祝大家顺利上岸，也能够在学术界有所收获。
+
 ![kkk](https://github.com/ThyrixYang/nju_cs_kaoyan_19/blob/master/pic2.jpg "欢迎报考")
 
